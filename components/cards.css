@@ -37,6 +37,15 @@
   align-items: center;
   gap: var(--ease-space-3, 0.75rem);
 }
+/* ── Card CTA Buttons / Links ───────────────────────────── */
+
+.ease-card a,
+.ease-card button {
+  position: relative;
+  z-index: 5;
+  pointer-events: auto;
+  cursor: pointer;
+}
 
 /* Card title & subtitle helpers */
 .ease-card-title {
@@ -67,10 +76,11 @@
 
 /* ── Hover Card ────────────────────────────────────────────── */
 
+
+
 .ease-card-hover {
   cursor: pointer;
   position: relative;
-  z-index: 1;
   transition:
     transform    var(--ease-speed-medium, 300ms) var(--ease-ease, cubic-bezier(0.4, 0, 0.2, 1)),
     box-shadow   var(--ease-speed-medium, 300ms) var(--ease-ease, cubic-bezier(0.4, 0, 0.2, 1)),
@@ -83,7 +93,6 @@
     box-shadow: var(--ease-shadow-xl, 0 20px 25px -5px rgba(0, 0, 0, 0.45),
                        0 10px 10px -5px rgba(0, 0, 0, 0.30));
     border-color: var(--ease-color-primary-light, #a09af8);
-    z-index: 2;
   }
 }
 
